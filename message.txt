@@ -1,1 +1,4 @@
+HEAD
 Welcome to our Version Control lab.
+Welcome student to the Git practical.
+edit-message
